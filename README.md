@@ -1,6 +1,6 @@
 # ValuationLab
 
-ValuationLab (this repository, `ai-in-validation-of-assets`) is a three statement forecasting and discounted cash flow (DCF) application for analysts and students who want every valuation figure to be traceable to a calculation. Historical figures, assumptions and market inputs are stored separately from valuation results. Every valuation number is produced by the Python calculation engine. The optional analyst quotes those results and does not calculate them.
+ValuationLab (this repository, `ai_in_validation_of_assets`) is a three statement forecasting and discounted cash flow (DCF) application for analysts and students who want every valuation figure to be traceable to a calculation. Historical figures, assumptions and market inputs are stored separately from valuation results. Every valuation number is produced by the Python calculation engine. The optional analyst quotes those results and does not calculate them.
 
 Northline Industrial, loaded for the demo user, is a **synthetic** company. It is not a filing, a market price or a recommendation.
 
@@ -131,6 +131,6 @@ Working demo on one synthetic company. Tests and the build pass in CI. It has no
 
 ## Licence
 
-No licence file is included, so all rights are reserved by default.
+MIT. See [LICENSE](LICENSE).
 
 More of my work: https://cv.omnitest.dev/
