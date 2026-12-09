@@ -34,7 +34,6 @@ export function Login() {
     <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center bg-paper px-6">
       <p className="text-xs uppercase tracking-[0.2em] text-teal">ValuationLab</p>
       <h1 className="mt-2 text-3xl font-medium">Sign in</h1>
-      <p className="mt-2 text-sm text-slate-600">The documented demo account is demo / demo-valuationlab. It opens the synthetic Northline model.</p>
       <form className="mt-6 space-y-3" onSubmit={form.handleSubmit(onSubmit)}>
         <label className="block text-sm">Username
           <input className="mt-1 w-full border border-line px-2 py-1" {...form.register("username")} />
